@@ -1,0 +1,4 @@
+retriever,MRR,Hit@1,Hit@3,Hit@5
+Similarity,0.9,0.8,1.0,1.0
+MMR,0.8875,0.8,0.95,1.0
+Hybrid BM25+Vec,0.6933,0.6,0.7,1.0

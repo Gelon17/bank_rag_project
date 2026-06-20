@@ -1,0 +1,40 @@
+2026-06-20 00:39:10,495 | INFO | Loading SentenceTransformer model from intfloat/multilingual-e5-base.
+2026-06-20 00:39:43,900 | INFO | [before] Q:  ака€ ставка по потребительскому кредиту | total=20.31s
+2026-06-20 00:39:45,392 | INFO | [before] Q: „то нужно дл€ открыти€ вклада? | total=1.49s
+2026-06-20 00:39:46,893 | INFO | [before] Q:  акой первоначальный взнос по семейной и | total=1.50s
+2026-06-20 00:40:00,303 | INFO | [before] Q: ћожно ли досрочно погасить кредит? | total=13.41s
+2026-06-20 00:40:02,050 | INFO | [before] Q: Ќа сколько застрахованы вклады в банке? | total=1.75s
+2026-06-20 00:41:06,765 | INFO | Cache speedup: 3845.8x
+2026-06-20 00:43:02,084 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:02,085 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:02,085 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:02,092 | ERROR | Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:02,095 | ERROR | Exception raised in Job[4]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-06-20 00:43:03,999 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:04,006 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:04,011 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:04,012 | ERROR | Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:04,014 | ERROR | Exception raised in Job[13]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-06-20 00:43:12,044 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:12,048 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:12,049 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:12,051 | ERROR | Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:12,055 | ERROR | Exception raised in Job[1]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-06-20 00:43:26,993 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:26,995 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:26,997 | ERROR | Prompt fix_output_format failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:26,999 | ERROR | Prompt response_relevance_prompt failed to parse output: The output parser failed to parse the output including retries.
+2026-06-20 00:43:27,003 | ERROR | Exception raised in Job[10]: RagasOutputParserException(The output parser failed to parse the output including retries.)
+2026-06-20 00:44:19,347 | ERROR | Exception raised in Job[0]: TimeoutError()
+2026-06-20 00:44:19,349 | ERROR | Exception raised in Job[2]: TimeoutError()
+2026-06-20 00:44:19,351 | ERROR | Exception raised in Job[6]: TimeoutError()
+2026-06-20 00:44:19,352 | ERROR | Exception raised in Job[14]: TimeoutError()
+2026-06-20 00:44:19,353 | ERROR | Exception raised in Job[12]: TimeoutError()
+2026-06-20 00:44:19,353 | ERROR | Exception raised in Job[11]: TimeoutError()
+2026-06-20 00:44:19,356 | ERROR | Exception raised in Job[9]: TimeoutError()
+2026-06-20 00:44:19,357 | ERROR | Exception raised in Job[8]: TimeoutError()
+2026-06-20 00:44:19,359 | ERROR | Exception raised in Job[5]: TimeoutError()
+2026-06-20 00:44:19,360 | ERROR | Exception raised in Job[7]: TimeoutError()
+2026-06-20 00:44:19,362 | ERROR | Exception raised in Job[3]: TimeoutError()
+2026-06-20 00:44:20,394 | WARNING | RAGAS evaluation error: unsupported format string passed to list.__format__
+2026-06-20 00:44:20,424 | INFO | Stage 4 complete.
